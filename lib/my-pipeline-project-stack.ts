@@ -31,7 +31,7 @@ export class MyPipelineProjectStacknew extends Stack {
         "master",
         {
           authentication: cdk.SecretValue.plainText(
-            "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",
+            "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",
           ),
           trigger: GitHubTrigger.NONE,
         },

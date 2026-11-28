@@ -30,9 +30,7 @@ export class MyPipelineProjectStacknew extends Stack {
         "Sreerang15/my-pipeline-project",
         "master",
         {
-          authentication: cdk.SecretValue.plainText(
-            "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",
-          ),
+          authentication: cdk.SecretValue.secretsManager("github-token"),
           trigger: GitHubTrigger.NONE,
         },
       ),

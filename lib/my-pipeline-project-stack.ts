@@ -43,13 +43,6 @@ export class MyPipelineProjectStacknew extends Stack {
         "node -v",
         "npx playwright install",
       ],
-      logging: {
-        cloudWatch: {
-          logGroup: new logs.LogGroup(this, "BuildLogGroup", {
-            logGroupName: "",
-          }),
-        },
-      },
     });
 
     // Define the pipeline
